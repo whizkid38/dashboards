@@ -1,0 +1,292 @@
+{
+ "published_at": "2026-12-06T16:47:02+00:00",
+ "built_at": "2026-12-06T16:47:02+00:00",
+ "boards": {
+  "nfl": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:09+00:00",
+   "last_try": "2026-12-06T16:45:09+00:00",
+   "data_asof": "2026-12-06T15:09:55.749789+00:00",
+   "digest": "4239915a46d6",
+   "api": "9/9",
+   "errors": []
+  },
+  "nba-hub": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:15+00:00",
+   "last_try": "2026-12-06T16:45:15+00:00",
+   "data_asof": "2026-12-06T16:45:10+00:00",
+   "digest": "7926954456a7",
+   "api": "23/23",
+   "errors": []
+  },
+  "nhl-hub": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:20+00:00",
+   "last_try": "2026-12-06T16:45:20+00:00",
+   "data_asof": "2026-12-06T16:40:11+00:00",
+   "digest": "8806a282fdff",
+   "api": "17/17",
+   "errors": []
+  },
+  "soccer": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:28+00:00",
+   "last_try": "2026-12-06T16:45:28+00:00",
+   "data_asof": "2026-12-06T09:09:51.938870+00:00",
+   "digest": "9b13172b178a",
+   "api": "152/152",
+   "errors": []
+  },
+  "golf": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:31+00:00",
+   "last_try": "2026-12-06T16:45:31+00:00",
+   "data_asof": "2026-12-06T09:30:39+00:00",
+   "digest": "092b56d3c5ad",
+   "api": "10/10",
+   "errors": []
+  },
+  "tennis": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:31+00:00",
+   "last_try": "2026-12-06T16:45:31+00:00",
+   "data_asof": "2026-12-06T09:14:07.376885+00:00",
+   "digest": "889db68255f4",
+   "api": "9/9",
+   "errors": []
+  },
+  "table-tennis": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:34+00:00",
+   "last_try": "2026-12-06T16:45:34+00:00",
+   "data_asof": "2026-12-06T16:44:07+00:00",
+   "digest": "f7c5361ee8cc",
+   "api": "64/64",
+   "errors": []
+  },
+  "f1": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:35+00:00",
+   "last_try": "2026-12-06T16:45:35+00:00",
+   "data_asof": "2026-12-06T12:43:23.069168+00:00",
+   "digest": "ce41813f5de7",
+   "api": "26/26",
+   "errors": []
+  },
+  "milb": {
+   "ok": true,
+   "last_ok": "2026-11-30T02:32:18+00:00",
+   "last_try": "2026-11-30T02:32:18+00:00",
+   "data_asof": "2026-11-06T17:59:15.447325+00:00",
+   "digest": "60a56a565597",
+   "api": "18/20",
+   "errors": [
+    "aa/api/game/2026-09-23_850994: HTTP 404",
+    "aa/api/game/2026-09-23_851003: HTTP 404"
+   ],
+   "offseason": {
+    "back": "late March",
+    "season": "late March to September"
+   }
+  },
+  "cbb": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:45+00:00",
+   "last_try": "2026-12-06T16:45:45+00:00",
+   "data_asof": "2026-12-06T16:39:08.401478+00:00",
+   "digest": "2221caa4569b",
+   "api": "145/145",
+   "errors": []
+  },
+  "cfb": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:46+00:00",
+   "last_try": "2026-12-06T16:45:46+00:00",
+   "data_asof": "2026-12-06T16:37:02.517343+00:00",
+   "digest": "5c12254358f0",
+   "api": "42/42",
+   "errors": []
+  },
+  "cbh": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:48+00:00",
+   "last_try": "2026-12-06T16:45:48+00:00",
+   "data_asof": "2026-12-06T16:20:28.478337+00:00",
+   "digest": "7e20d84ce962",
+   "api": "83/83",
+   "errors": []
+  },
+  "cb": {
+   "ok": true,
+   "last_ok": "2026-11-30T02:32:15+00:00",
+   "last_try": "2026-11-30T02:32:15+00:00",
+   "data_asof": "2026-10-16T10:57:24.851210+00:00",
+   "digest": "a6f19b38e186",
+   "api": "9/9",
+   "errors": [],
+   "offseason": {
+    "back": "mid-February",
+    "season": "February to June"
+   }
+  },
+  "nflprops": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:49+00:00",
+   "last_try": "2026-12-06T16:45:49+00:00",
+   "data_asof": "2026-12-06T13:47:36.838599+00:00",
+   "digest": "3a446e4af534",
+   "api": "7/8",
+   "errors": [
+    "api/wk/plays: HTTP 404"
+   ]
+  },
+  "cbbprops": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:54+00:00",
+   "last_try": "2026-12-06T16:45:54+00:00",
+   "data_asof": "2026-12-06T16:41:24.129528+00:00",
+   "digest": "428e2409d10a",
+   "api": "7/8",
+   "errors": [
+    "api/wk/plays: HTTP 404"
+   ]
+  },
+  "nhl": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:55+00:00",
+   "last_try": "2026-12-06T16:45:55+00:00",
+   "data_asof": "2026-12-06T16:31:12.748791+00:00",
+   "digest": "b2981d765d72",
+   "api": "8/8",
+   "errors": []
+  },
+  "nhl-saves": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:45:57+00:00",
+   "last_try": "2026-12-06T16:45:57+00:00",
+   "data_asof": "2026-12-06T16:37:16.291460+00:00",
+   "digest": "d7d2224dabe3",
+   "api": "8/8",
+   "errors": []
+  },
+  "nba": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:46:06+00:00",
+   "last_try": "2026-12-06T16:46:06+00:00",
+   "data_asof": "2026-12-06T16:40:51.883288+00:00",
+   "digest": "705979e1160d",
+   "api": "8/8",
+   "errors": []
+  },
+  "nhl-games": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:46:07+00:00",
+   "last_try": "2026-12-06T16:46:07+00:00",
+   "data_asof": "2026-12-06T16:40:11+00:00",
+   "digest": "5899693348ae",
+   "api": "6/6",
+   "errors": []
+  },
+  "nba-games": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:46:08+00:00",
+   "last_try": "2026-12-06T16:46:08+00:00",
+   "data_asof": null,
+   "digest": "b6bc3b6c06bc",
+   "api": "12/12",
+   "errors": []
+  },
+  "soccerprops": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:46:15+00:00",
+   "last_try": "2026-12-06T16:46:15+00:00",
+   "data_asof": "2026-12-06T09:09:51.938870+00:00",
+   "digest": "47a7ac5f408c",
+   "api": "12/12",
+   "errors": []
+  },
+  "wbb": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:46:20+00:00",
+   "last_try": "2026-12-06T16:46:20+00:00",
+   "data_asof": "2026-12-06T16:38:05.495326+00:00",
+   "digest": "014a2f32925e",
+   "api": "85/85",
+   "errors": [
+    "rewrite not found: href=\"/\""
+   ]
+  },
+  "mbb": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:46:59+00:00",
+   "last_try": "2026-12-06T16:46:59+00:00",
+   "data_asof": "2026-12-06T16:39:08.401478+00:00",
+   "digest": "7f7653189aa6",
+   "api": "46/46",
+   "errors": [
+    "rewrite not found: href=\"/\""
+   ]
+  },
+  "cfblines": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:46:59+00:00",
+   "last_try": "2026-12-06T16:46:59+00:00",
+   "data_asof": "2026-12-06T16:37:02.517343+00:00",
+   "digest": "49c0fd64d20f",
+   "api": "5/5",
+   "errors": [
+    "rewrite not found: href=\"/\""
+   ]
+  },
+  "cfbprops": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:47:02+00:00",
+   "last_try": "2026-12-06T16:47:02+00:00",
+   "data_asof": "2026-12-05T16:56:07.940757+00:00",
+   "digest": "0a30f1b0364c",
+   "api": "30/31",
+   "errors": [
+    "api/wk/plays: HTTP 404"
+   ]
+  },
+  "weather": {
+   "ok": true,
+   "last_ok": "2026-12-06T16:47:02+00:00",
+   "last_try": "2026-12-06T16:47:02+00:00",
+   "data_asof": "2026-12-06T16:26:47.113299+00:00",
+   "digest": "93891d138bc0",
+   "api": "2/2",
+   "errors": []
+  }
+ },
+ "known": [
+  "cb",
+  "cbb",
+  "cbbprops",
+  "cbh",
+  "cfb",
+  "cfblines",
+  "cfbprops",
+  "f1",
+  "golf",
+  "mbb",
+  "milb",
+  "nba",
+  "nba-games",
+  "nba-hub",
+  "nfl",
+  "nflprops",
+  "nhl",
+  "nhl-games",
+  "nhl-hub",
+  "nhl-saves",
+  "soccer",
+  "soccerprops",
+  "table-tennis",
+  "tennis",
+  "wbb",
+  "weather"
+ ],
+ "redactions": 0
+}
