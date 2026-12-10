@@ -1,0 +1,18 @@
+/* wk-game.css — the fleet game card's shared pieces (2026-12-07, owner: one layout across every sport).
+   Load it after wk.css and the page's own styles. Pair with wk-game.js (WKGame.bar). Every hub uses these rules instead of
+   its own copy, so the Win chance bar looks and behaves the same everywhere. */
+
+/* Win chance: one neutral bar under the teams; the favourite's share filled; both ends labelled (team, %, fair odds);
+   a 3-way game (soccer) adds the draw share in the middle and a centred draw label under the bar. */
+.gc-wp{display:grid;grid-template-columns:minmax(0,max-content) minmax(40px,1fr) minmax(0,max-content);align-items:center;gap:8px;margin:8px 14px 0;font-size:12px;color:var(--dim)}
+.gc-wp .wl{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;grid-column:1/-1;margin-bottom:-4px}
+.gc-wp b{font:600 12.5px var(--mono);color:var(--dim);white-space:nowrap;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.gc-wp b.fav{color:var(--bright)}
+.gc-wp .bar{height:6px;border-radius:999px;display:flex;gap:2px;overflow:hidden;min-width:40px}
+.gc-wp .bar i{display:block;height:100%;background:var(--border2)}
+.gc-wp .bar i.fav{background:var(--accent)}
+.gc-wp .dl{grid-column:2;text-align:center;font:600 12px var(--mono);color:var(--dim);margin-top:-4px}
+.gc-wp .dl.fav{color:var(--bright)}
+.gc-wp .fair{font:500 11px var(--mono);color:var(--dim);margin-left:4px;letter-spacing:0;text-transform:none;white-space:nowrap}
+.gc-wp .fair.pre{margin:0 4px 0 0}
+@media (max-width:420px){.gc-wp{gap:6px}.gc-wp b{font-size:12px}.gc-wp .fair{font-size:10.5px}}
